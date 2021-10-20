@@ -1,1 +1,1 @@
-![file:///C:/Users/purpl/Downloads/My%20Resume.pdf](Resume)
+[Resume](file:///C:/Users/purpl/Downloads/My%20Resume.pdf)
